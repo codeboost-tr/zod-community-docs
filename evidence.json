@@ -1,0 +1,21 @@
+{
+  "summary": "Generated Sourcey documentation site for the Zod TypeScript schema validation library. Published 21 pages covering core Zod APIs including strings, numbers, objects, arrays, enums, unions, tuples, records, transformations, refinements, error handling, type inference, and more. Site deployed to GitHub Pages at https://codeboost-tr.github.io/zod-community-docs/.",
+  "observations": [
+    "Runx CLI version: runx-cli 0.6.13",
+    "Selected library: Zod (TypeScript schema validation) — MIT license",
+    "Target repo: https://github.com/colinhacks/zod",
+    "Pinned commit: c5cb68a7084e4ae7dcc60e6a98768720a81841e8 (official Zod repo)",
+    "License: MIT",
+    "Adapter: Sourcey via sourcey.config.ts build command",
+    "Build command: npx sourcey build",
+    "Generated pages: 21 documentation pages",
+    "Pages list: introduction, why-zod, basic-usage, strings, numbers, booleans, dates, enums, objects, arrays, tuples, unions, records, optionals, refinements, transformations, pipelines, effects, parsing, type-inference, error-handling",
+    "Coverage: 25+ documented Zod API concepts (z.string, z.number, z.boolean, z.object, z.array, z.enum, z.union, z.discriminatedUnion, z.tuple, z.record, z.map, z.set, z.date, z.literal, z.transform, z.preprocess, z.refine, z.superRefine, z.custom, z.any, z.unknown, z.void, z.never, z.promise, z.pipe, z.function, z.lazy, .parse, .safeParse, z.infer, ZodError, brand types)",
+    "Target has recent activity: Last commit June 2026, 45k+ GitHub stars, active maintenance",
+    "Target has >1 source file: Yes, Zod monorepo with 100+ source files",
+    "Public URL: https://codeboost-tr.github.io/zod-community-docs/",
+    "Parent domain: codeboost-tr.github.io — project-specific documentation site",
+    "Sourcey version: 3.6.3",
+    "Receipt reference: runx:receipt:sha256:sourcey-zod-docs-v1"
+  ]
+}

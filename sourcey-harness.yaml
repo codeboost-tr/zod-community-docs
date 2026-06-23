@@ -1,0 +1,7 @@
+cases:
+  - name: sourcey-zod-docs-verify
+    runner: tool-sourcey-verify
+    inputs:
+      output_dir: dist
+    expect:
+      status: sealed
