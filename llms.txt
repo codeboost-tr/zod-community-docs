@@ -1,0 +1,27 @@
+# Zod Docs
+
+> What is Zod and how to get started with TypeScript-first schema validation
+
+## Documentation
+
+- [Introduction](/introduction.html): What is Zod and how to get started with TypeScript-first schema validation
+- [Why Zod](/why-zod.html): Understand the advantages of Zod over other validation libraries
+- [Basic Usage](/basic-usage.html): Learn the fundamentals of creating and using Zod schemas
+- [Strings](/strings.html): String validation with Zod — length, patterns, emails, URLs, and more
+- [Numbers](/numbers.html): Number validation with Zod — ranges, integers, multiples, and more
+- [Booleans, Null, Undefined](/booleans.html): Boolean, null, undefined, and void schemas in Zod
+- [Dates and Literals](/dates.html): Date validation and literal types in Zod
+- [Enums](/enums.html): Enum validation in Zod — z.enum, z.nativeEnum
+- [Objects](/objects.html): Object schema validation with Zod — shapes, nesting, partial, pick, omit
+- [Arrays](/arrays.html): Array validation with Zod — min, max, nonempty, element validation
+- [Tuples](/tuples.html): Tuple validation with Zod — fixed-length arrays with typed positions
+- [Unions and Discriminated Unions](/unions.html): Union types in Zod — z.union, z.discriminatedUnion
+- [Records and Maps](/records.html): Record, map, and set validation in Zod
+- [Optional and Default Values](/optionals.html): Making fields optional, nullable, or setting defaults in Zod
+- [Refinements](/refinements.html): Custom validation with z.refine and z.superRefine
+- [Transformations](/transformations.html): Data transformation with z.transform and z.preprocess
+- [Pipelines](/pipelines.html): Combining schemas with z.pipe for sequential validation and transformation
+- [Custom and Effects](/effects.html): Custom schemas, effects, and special types in Zod
+- [Parsing and Validation](/parsing.html): Parse, safeParse, parseAsync, and validation strategies in Zod
+- [Type Inference](/type-inference.html): Inferring TypeScript types from Zod schemas
+- [Error Handling](/error-handling.html): Working with ZodError, formatting errors, and custom error messages
