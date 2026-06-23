@@ -1,0 +1,11 @@
+{
+  "name": "zod-docs",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://zod-docs.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/colinhacks/zod"
+  },
+  "description": "Community documentation for Zod — TypeScript-first schema validation"
+}
